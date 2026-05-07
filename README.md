@@ -4,7 +4,7 @@
 
 | Field        | Details                        |
 |--------------|-------------------------------|
-| **Name**     | [Your Full Name]               |
+| **Name**     | [Maryann Mweru Wambui]               |
 | **Date**     | May 2026                       |
 | **Role**     | Software Developer             |
 | **Duration** | 2 Hours                        |
